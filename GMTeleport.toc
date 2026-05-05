@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: GM Teleport
+## Notes: Click the world map to teleport there
+## Version: 3.0
+## SavedVariables: GMTeleportDB
+
+GMTeleport.lua
